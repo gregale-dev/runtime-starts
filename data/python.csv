@@ -1,0 +1,9 @@
+runtime,pair,utc,before,after,parked_ms,running_ms,prior_stamp_preserved,pair_stamp_equal
+python,1,2026-12-17T22:38:02+00:00,0,1,647.693,523.216,True,True
+python,2,2026-12-17T22:38:07+00:00,0,1,674.564,486.116,True,True
+python,3,2026-12-17T22:38:11+00:00,0,1,643.082,502.847,True,True
+python,4,2026-12-17T22:38:14+00:00,0,1,1785.974,488.728,False,True
+python,5,2026-12-17T22:38:27+00:00,0,1,658.767,490.761,False,True
+python,6,2026-12-17T22:38:31+00:00,0,1,647.11,486.971,True,True
+python,7,2026-12-17T22:38:35+00:00,0,1,637.873,487.977,True,True
+python,8,2026-12-17T22:38:38+00:00,0,1,670.29,488.206,True,True

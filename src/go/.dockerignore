@@ -1,0 +1,4 @@
+.gregale
+.env*
+.git
+__pycache__
